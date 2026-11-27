@@ -233,3 +233,5 @@ a { color: inherit; }
   @keyframes introFade { from { opacity: 0; } }
   .orb, .spark i, .live-dot { animation: none; }
 }
+.d-thumbs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.d-thumbs img { border-radius: var(--r-sm); border: 1px solid var(--line); aspect-ratio: 16 / 8; object-fit: cover; }
