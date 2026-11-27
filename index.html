@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StudioCrew: a Roblox game studio run by 16 AI agents</title>
+<meta name="description" content="Tell the Lead what you want. Sixteen AI specialists design it, build it in your Roblox Studio, play-test it and fix what breaks. Nothing ships until you say yes.">
+<meta property="og:title" content="StudioCrew: a Roblox game studio run by 16 AI agents">
+<meta property="og:description" content="Your idea in, a tested Roblox game out. You approve every piece.">
+<meta property="og:image" content="img/after.jpg">
+<meta name="theme-color" content="#06070a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='4' width='24' height='24' rx='7' fill='%238b7cff'/%3E%3Crect x='11' y='11' width='10' height='10' rx='2' fill='%2306070a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="bg" aria-hidden="true">
+  <div class="orb-p" data-parallax="0.12"><div class="orb orb-1"></div></div>
+  <div class="orb-p" data-parallax="-0.08"><div class="orb orb-2"></div></div>
+  <div class="orb-p" data-parallax="0.05"><div class="orb orb-3"></div></div>
+</div>
+
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="StudioCrew home"><span class="logo-mark" aria-hidden="true"></span>StudioCrew</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+    <nav id="menu" class="menu" aria-label="Main">
+      <div class="nav-links">
+        <a href="#crew">Crew</a>
+        <a href="#how">How it works</a>
+        <a href="#results">Results</a>
+        <a href="#design">Design</a>
+        <a href="#review">Review</a>
+        <a href="#start">Get started</a>
+      </div>
+      <a class="btn btn-light" href="#start">Join the testers <span class="arrow" aria-hidden="true">&rarr;</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- Hero -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow intro" style="--i:0"><span class="live-dot"></span> Builds inside your own Roblox Studio</p>
+      <h1 class="intro" style="--i:1">Your Roblox game, <span class="grad">built by a crew of 16 AI agents.</span></h1>
+      <p class="lede intro" style="--i:2">Tell the Lead what you want. Specialists design it, build it in Studio, play it like a player and fix what breaks. Nothing ships until you say yes.</p>
+      <div class="actions intro" style="--i:3">
+        <a class="btn btn-light" href="#start">Join the testers <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <a class="btn btn-ghost" href="#how">See how a game gets made</a>
+      </div>
+      <ul class="facts intro" style="--i:4">
+        <li><b>16</b> specialists</li>
+        <li><b>1</b> Lead you talk to</li>
+        <li>Runs on <b>your Claude plan</b></li>
+      </ul>
+    </div>
+
+    <div class="stage intro" style="--i:5" data-scroll3d>
+      <div class="frame">
+        <div class="frame-bar"><i></i><i></i><i></i><span>StudioCrew &middot; Real Test 1</span></div>
+        <img src="img/app-home.png" alt="The StudioCrew app: chat with the Lead on the left, the crew list with Economy at work on the right" width="1344" height="821">
+      </div>
+      <div class="float f-1 glass tilt" data-tilt="8" data-ticks="700">
+        <p class="f-title">Live run</p>
+        <ul class="run">
+          <li data-tick><span class="who">Economy</span> re-tunes early prices</li>
+          <li data-tick><span class="who">Tester</span> plays from a fresh save</li>
+          <li data-tick><span class="who">Inspector</span> sweeps the whole game</li>
+        </ul>
+        <p class="done" data-done>Sent to Review &check;</p>
+      </div>
+      <div class="float f-2 glass tilt" data-tilt="8">
+        <p class="f-title">Needs your yes</p>
+        <p class="f-body">UI polish: Winter Wonder</p>
+        <span class="chip">Looks good</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Crew -->
+<section class="sec" id="crew">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kicker">The crew</p>
+      <h2>Sixteen specialists. <span class="dim">Each one has a single job.</span></h2>
+      <p class="sub">You only talk to the Lead. It splits your idea into steps and hands each one to the agent who does it best, then checks their work.</p>
+    </div>
+    <ul class="crew" data-stagger="4">
+      <li class="agent panel spot lift lead"><span class="dot"></span><b>Lead</b><span>Your AI manager</span></li>
+      <li class="agent panel spot lift"><span class="dot"></span><b>Scout</b><span>Trends and pitches</span></li>
+      <li class="agent panel spot lift"><span class="dot"></span><b>Designer</b><span>Design doc and build plan</span></li>
+      <li class="agent panel spot lift"><span class="dot"></span><b>Coder</b><span>Game systems in Studio</span></li>
+      <li class="agent panel spot lift"><span class="dot"></span><b>UI</b><span>Menus, HUD and shop</span></li>
+      <li class="agent panel spot lift"><span class="dot"></span><b>World</b><span>Map, terrain, lighting</span></li>
+      <li class="agent panel spot lift"><span class="dot"></span><b>Assets</b><span>Models, sounds, effects</span></li>
+      <li class="agent panel spot lift"><span class="dot"></span><b>Modeller</b><span>Designs single models</span></li>
+      <li class="agent panel spot lift"><span class="dot"></span><b>Tester</b><span>Plays every build</span></li>
+      <li class="agent panel spot lift"><span class="dot"></span><b>Device Tester</b><span>Phone, PC, gamepad</span></li>
+      <li class="agent panel spot lift"><span class="dot"></span><b>Security</b><span>Exploits, purchases, saves</span></li>
+      <li class="agent panel spot lift"><span class="dot"></span><b>Economy</b><span>Prices and pacing</span></li>
+      <li class="agent panel spot lift"><span class="dot"></span><b>Shop</b><span>Passes and products</span></li>
+      <li class="agent panel spot lift"><span class="dot"></span><b>Art</b><span>Icon and thumbnails</span></li>
+      <li class="agent panel spot lift"><span class="dot"></span><b>Live Ops</b><span>Numbers after launch</span></li>
+      <li class="agent panel spot lift"><span class="dot"></span><b>Inspector</b><span>Final check of the game</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- How it works -->
+<section class="sec" id="how">
+  <div class="wrap split">
+    <div class="head reveal" data-from="left">
+      <p class="kicker">How a game gets made</p>
+      <h2>From one sentence to a tested build. <span class="dim">You steer at every step.</span></h2>
+      <ol class="steps" data-stagger>
+        <li><b>Pitch.</b> Scout reads today's Roblox charts and pitches ideas with the numbers behind them.</li>
+        <li><b>Plan.</b> Designer writes the design doc: the loop, the first 60 seconds, every price in one table.</li>
+        <li><b>Build.</b> Coder, UI, World and Assets build it step by step in your Roblox Studio.</li>
+        <li><b>Test.</b> Testers play every step like a real player, on phone and PC, and send failures back.</li>
+        <li><b>Sign off.</b> The Inspector sweeps the whole game. Then it comes to you.</li>
+      </ol>
+    </div>
+    <div class="log panel spot reveal" data-from="right" data-ticks="520">
+      <div class="log-head"><span class="live-dot"></span> Snowball Fling &middot; build log</div>
+      <ul>
+        <li data-tick><span class="t">Scout</span> 3 pitches from today's charts</li>
+        <li data-tick><span class="t">Designer</span> design.md: 14 build steps</li>
+        <li data-tick><span class="t">World</span> greybox valley, 4 zones</li>
+        <li data-tick><span class="t">Coder</span> saving, fling server, upgrade</li>
+        <li data-tick><span class="t">UI</span> HUD, fling button, catch card</li>
+        <li data-tick><span class="t">Tester</span> 6 flings, 5 forced: PASS</li>
+        <li data-tick><span class="t">Device</span> iPhone 7, iPhone 14, PC: PASS</li>
+        <li data-tick><span class="t">Security</span> remotes and saves: PASS</li>
+        <li data-tick><span class="t">Inspector</span> no game errors</li>
+      </ul>
+      <p class="log-done" data-done>Sent to Review &rarr; waiting for your yes</p>
+    </div>
+  </div>
+</section>
+
+<!-- Results -->
+<section class="sec" id="results">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kicker">One polish pass</p>
+      <h2>From plain blocks to a finished look. <span class="dim">About an hour, no credits spent.</span></h2>
+    </div>
+    <div class="ba" data-stagger="2">
+      <figure class="shot panel"><span class="tag">Before</span><img src="img/before.jpg" alt="Snowball Fling before the polish pass: block trees and plain coloured parts" loading="lazy" width="1440" height="701"></figure>
+      <figure class="shot panel"><span class="tag tag-hi">After</span><img src="img/after.jpg" alt="Snowball Fling after the polish pass: a log lodge, red barn and snowy pine models" loading="lazy" width="1440" height="701"></figure>
+    </div>
+    <dl class="stats" data-stagger="4">
+      <div class="stat panel"><dt>3D models</dt><dd><span data-count="173">173</span></dd><p>were 0</p></div>
+      <div class="stat panel"><dt>Textured parts</dt><dd><span data-count="167">167</span></dd><p>were 0</p></div>
+      <div class="stat panel"><dt>Parts in the world</dt><dd><span data-count="536">536</span></dd><p>were 998, lighter on phones</p></div>
+      <div class="stat panel"><dt>UI images</dt><dd><span data-count="9">9</span></dd><p>were 0</p></div>
+    </dl>
+  </div>
+</section>
+
+<!-- Gameplay -->
+<section class="sec" id="gameplay">
+  <div class="wrap split">
+    <div class="head reveal" data-from="left">
+      <p class="kicker">Gameplay, not just design</p>
+      <h2>Timed with a stopwatch. <span class="dim">Played like a real kid would.</span></h2>
+      <p class="sub">A design doc can be right and the game can still feel slow. So the testers play from a fresh save with the real controls and time every moment. Miss a gate and it goes back to be fixed.</p>
+    </div>
+    <div class="gates panel spot reveal" data-from="right" data-ticks="600">
+      <div class="track"><div class="fill"></div></div>
+      <ol>
+        <li data-tick><span class="sec-t">0:05</span><b>First fling</b><span class="ok">&check;</span></li>
+        <li data-tick><span class="sec-t">0:10</span><b>First coins</b><span class="ok">&check;</span></li>
+        <li data-tick><span class="sec-t">0:15</span><b>First upgrade bought</b><span class="ok">&check;</span></li>
+        <li data-tick><span class="sec-t">1:00</span><b>Loop closed 3 times</b><span class="ok">&check;</span></li>
+        <li data-tick><span class="sec-t">5:00</span><b>Something new every 30-60 s</b><span class="ok">&check;</span></li>
+      </ol>
+      <p class="log-done" data-done>Pacing test: average player and slow kid</p>
+    </div>
+  </div>
+</section>
+
+<!-- Design -->
+<section class="sec" id="design">
+  <div class="wrap split">
+    <div class="design-ui panel spot reveal" data-from="left">
+      <p class="field-label">Describe it</p>
+      <div class="prompt" data-type-on="A fluffy snow bunny pet, chunky and cute, white with a pale blue scarf">A fluffy snow bunny pet, chunky and cute, white with a pale blue scarf</div>
+      <div class="pills"><span class="chip on">Stylized</span><span class="chip">Standard size</span></div>
+      <img src="img/game-critters.jpg" alt="Six critter models the crew made for Snowball Fling: bunny, penguin, fox, yak, owl" loading="lazy" width="1440" height="701">
+      <div class="design-actions"><span class="chip on">Keep it</span><span class="chip">Add to game</span><span class="chip">Send back</span><span class="chip">3 variants</span></div>
+    </div>
+    <div class="head reveal" data-from="right">
+      <p class="kicker">Design</p>
+      <h2>Describe a model. <span class="dim">Get it in three views.</span></h2>
+      <p class="sub">The Modeller builds it in Studio, away from your map, and shows it next to a player for scale, close up and on a showcase pedestal. Keep it, add it to your game, ask for changes or get three variants.</p>
+      <ul class="ticks">
+        <li>Voxel, stylized, low-poly or realistic</li>
+        <li>Roblox's free generator, Studio parts or your Blender</li>
+        <li>Size in studs and part counts on every result</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Review -->
+<section class="sec" id="review">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kicker">You have the final say</p>
+      <h2>Every piece comes to you first. <span class="dim">Approve it, or say what to change.</span></h2>
+    </div>
+    <div class="review-shot reveal" data-from="rise">
+      <div class="frame">
+        <div class="frame-bar"><i></i><i></i><i></i><span>Review</span></div>
+        <img src="img/app-review.png" alt="The Review page: three pieces of work with screenshots, each with Looks good, Small changes and Redo it buttons" loading="lazy" width="1344" height="821">
+      </div>
+    </div>
+    <ul class="trio" data-stagger="3">
+      <li class="panel spot lift tilt" data-tilt="4"><h3>Nothing spends without you</h3><p>Uploads, credits and anything on Roblox show an approval card. Say no and the crew takes a free route.</p></li>
+      <li class="panel spot lift tilt" data-tilt="4"><h3>Your rules beat everything</h3><p>Say "no timed rewards" once. It's saved, and every agent follows it on every job after that.</p></li>
+      <li class="panel spot lift tilt" data-tilt="4"><h3>Steer mid-run</h3><p>Send a message while the crew works. The Lead picks it up at its next step, not after the run.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Knowledge -->
+<section class="sec" id="knowledge">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kicker">Why it works</p>
+      <h2>The crew studies what works. <span class="dim">Before every job.</span></h2>
+    </div>
+    <div class="bento" data-stagger="2">
+      <article class="tile panel spot tilt b-7" data-tilt="3">
+        <h3>Your own game-dev vault</h3>
+        <p>Point StudioCrew at your Obsidian vault. Agents search it before they build or judge anything, and name the notes they used.</p>
+        <div class="search"><span>vault_search</span> "pen signs readable on phones"</div>
+      </article>
+      <article class="tile panel spot tilt b-5" data-tilt="3">
+        <h3>Live Roblox charts</h3>
+        <p>Twice a day the app snapshots what is rising, so pitches come with real numbers.</p>
+        <div class="spark" aria-hidden="true"><i style="--h:30%"></i><i style="--h:42%"></i><i style="--h:38%"></i><i style="--h:55%"></i><i style="--h:61%"></i><i style="--h:74%"></i><i style="--h:92%"></i></div>
+      </article>
+      <article class="tile panel spot tilt b-5" data-tilt="3">
+        <h3>Starter kits</h3>
+        <p>Tested Luau kits for menus, currency, codes, daily rewards and tutorials. The crew restyles one instead of starting from zero.</p>
+      </article>
+      <article class="tile panel spot tilt b-7" data-tilt="3">
+        <h3>Five art styles</h3>
+        <p>Pick a look before the first build. Lighting, palette and UI follow it from the first screen.</p>
+        <div class="swatches" aria-hidden="true"><i style="--c:#60ba46"></i><i style="--c:#f0e1be"></i><i style="--c:#ebf5ff"></i><i style="--c:#5a3c78"></i><i style="--c:#4b963c"></i></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Start -->
+<section class="sec close" id="start">
+  <div class="wrap">
+    <div class="close-card panel spot reveal" data-from="rise">
+      <h2>Make your next Roblox game <span class="grad">with a crew.</span></h2>
+      <p class="sub">StudioCrew is in private testing on Windows. You need Roblox Studio and Claude Code on a Claude Pro or Max plan; usage comes out of your own plan.</p>
+      <div class="actions">
+        <a class="btn btn-light" href="mailto:hello@studiocrew.example?subject=StudioCrew%20testers">Join the testers <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <a class="btn btn-ghost" href="#crew">Meet the crew</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-row">
+    <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true"></span>StudioCrew</a>
+    <p>Not affiliated with Roblox Corporation. Roblox and Roblox Studio are trademarks of Roblox Corporation. Screenshots are from Snowball Fling, a game the crew built in testing.</p>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
